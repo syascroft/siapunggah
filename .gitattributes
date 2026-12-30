@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+dist/index.html linguist-generated=true
+font.css linguist-vendored=true
+icons.js linguist-vendored=true

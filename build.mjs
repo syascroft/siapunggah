@@ -1,0 +1,12 @@
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+const read = file => readFileSync(new URL(file,import.meta.url),'utf8')
+const style = ['font.css','style.css'].map(read).join('\n')
+const scripts = ['icons.js','media.js','app.js','check.js'].map(read).join('\n')
+const licenses = ['LICENSE','OFL.txt','LUCIDE.txt'].map(read).join('\n')
+const html = read('page.html')
+  .replace('/*styles*/',()=>style)
+  .replace('/*icons*/','')
+  .replace('/*app*/',()=>scripts)
+  .replace('</head>',()=>'<!--\n'+licenses+'\n-->\n</head>')
+mkdirSync(new URL('dist/',import.meta.url),{recursive:true})
+writeFileSync(new URL('dist/index.html',import.meta.url),html)

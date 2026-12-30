@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kompres dan potong foto, gabungkan foto menjadi PDF, dan periksa syarat berkas langsung di browser.">
+<title>SiapUnggah — Alat foto dan PDF</title>
+<style>/*styles*/</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="./index.html" aria-label="SiapUnggah, beranda"><span class="mark"><i data-icon="upload"></i></span><span>Siap<b>Unggah</b></span></a>
+<div class="row"><button id="help"><i data-icon="circle-help"></i>Panduan</button><span class="divider"></span><button id="theme" aria-label="Mode gelap"><i data-icon="moon"></i></button></div>
+</div></header>
+<main>
+<h1>Siapkan berkasmu</h1>
+<p class="lead">Kompres, potong, dan ubah foto jadi PDF langsung di perangkatmu.</p>
+<section class="panel" aria-label="Pengolah berkas">
+<nav aria-label="Pilih alat">
+<button aria-pressed="true"><i data-icon="image-down"></i>Kompres Foto</button>
+<button aria-pressed="false"><i data-icon="crop"></i>Potong Foto</button>
+<button aria-pressed="false"><i data-icon="file-text"></i>Foto ke PDF</button>
+<button aria-pressed="false"><i data-icon="list-checks"></i>Cek Berkas</button>
+</nav>
+<div id="work"></div>
+<div role="status" id="message"></div>
+<div class="secure"><i data-icon="shield-check"></i>Berkas diproses di perangkatmu dan tetap privat</div>
+</section>
+</main>
+<footer><span>© 2026 SiapUnggah</span><div class="row"><button id="source"><i data-icon="code-xml"></i>Open Source</button><button id="privacy">Privasi</button></div></footer>
+<input type="file" hidden id="picker" accept="image/jpeg,image/png,image/webp">
+<dialog aria-labelledby="dialogTitle"><div class="row between"><h2 id="dialogTitle"></h2><button aria-label="Tutup" id="close"><i data-icon="x"></i></button></div><div id="content"></div></dialog>
+<template id="empty">
+<div id="drop">
+<div class="art" aria-hidden="true">
+<div class="paper"></div><div class="photo"><div class="sky"><span></span></div></div>
+<div class="badge"><i data-icon="arrow-up"></i></div>
+<span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span><span class="spark s4"></span>
+</div>
+<h2>Seret dan lepas foto di sini</h2>
+<p>JPG, PNG, atau WebP <span>•</span> Maks. 20 MB per foto</p>
+<button class="primary" id="pick"><i data-icon="upload"></i>Pilih Foto</button>
+</div>
+</template>
+<script>/*icons*/
+/*app*/
+</script></body></html>
